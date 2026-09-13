@@ -47,7 +47,7 @@
     "electron-builder": "26.8.1",
     "file-loader": "6.2.0",
     "glob": "10.3.10",
-    "mocha": "10.2.0",
+    "mocha": "10.8.2",
     "node-abi": "4.28.0",
     "node-gyp": "12.2.0",
     "node-loader": "2.0.0",
